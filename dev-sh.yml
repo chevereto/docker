@@ -6,6 +6,10 @@ services:
       - chevereto
     volumes:
       - database:/var/lib/mysql
+      - type: bind
+        source: ./scripts/mysql/test-grants.sql
+        target: /docker-entrypoint-initdb.d/10-test-grants.sql
+        read_only: true
     ports:
       - ${DB_PORT}:3306
     restart: always
