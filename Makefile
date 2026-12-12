@@ -115,7 +115,7 @@ sync:
 	@git remote -v
 	@git fetch --tags -f && git pull --rebase --autostash
 	@echo "Listing available branches..."
-	@git --no-pager branch --sort=-committerdate
+	@git --no-pager branch -a --sort=-committerdate
 	@echo '[OK] Run `git switch <branch>` to change branch if needed'
 
 # Docker
