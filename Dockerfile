@@ -215,6 +215,8 @@ RUN mkdir -p images/_assets \
     importing/parse-users \
     && chown -R www-data:www-data /var/scripts /var/www/html
 
+COPY --chown=www-data chevereto/ .
+
 USER www-data
 
 EXPOSE 8080
