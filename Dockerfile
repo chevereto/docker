@@ -5,8 +5,8 @@ FROM composer:2 AS composer
 
 FROM php:${PHP}-apache-trixie AS builder
 
-ARG IMAGEMAGICK=7.1.2-36
-ARG LIBVIPS=8.18.7
+ARG IMAGEMAGICK=7.1.2-37
+ARG LIBVIPS=8.19.0
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
         pkg-config \
