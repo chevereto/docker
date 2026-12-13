@@ -1,12 +1,14 @@
 ARG VERSION=5.0
 ARG PHP=8.3
+ARG IMAGEMAGICK=7.1.2-37
+ARG LIBVIPS=8.19.0
 
 FROM composer:2 AS composer
 
 FROM php:${PHP}-apache-trixie AS builder
 
-ARG IMAGEMAGICK=7.1.2-37
-ARG LIBVIPS=8.19.0
+ARG IMAGEMAGICK
+ARG LIBVIPS
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
         pkg-config \
@@ -172,8 +174,6 @@ RUN apt-get update && apt-get install -y \
         /etc/apache2/conf-available/security.conf \
     && chown -R www-data:www-data /var/run/apache2 /var/lock/apache2 /var/log/apache2 /var/www/html \
     && apt-get clean && rm -rf /var/lib/apt/lists/*
-
-ARG SERVICING=docker
 
 ENV CHEVERETO_ERROR_LOG=/dev/stderr \
     CHEVERETO_MAX_EXECUTION_TIME_SECONDS=30 \
