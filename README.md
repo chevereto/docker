@@ -13,7 +13,7 @@
 
 > 🔔 [Stay updated](https://chevereto.com/go/newsletter) with the latest news from Chevereto.
 
-Dockerfile driven template project for building images and manage containers for **Chevereto V4** projects. Go to [GitHub Container Registry](https://github.com/chevereto/chevereto/pkgs/container/chevereto/versions) or [Docker Hub](https://hub.docker.com/r/chevereto/chevereto/tags) for ready to use tagged images/versions.
+Dockerfile driven template project for building images and manage containers for **Chevereto V5** projects. Go to [GitHub Container Registry](https://github.com/chevereto/chevereto/pkgs/container/chevereto/versions) or [Docker Hub](https://hub.docker.com/r/chevereto/chevereto/tags) for ready to use tagged images/versions.
 
 > **Warning**: Do not publish Docker images to a public registry when using a paid Chevereto edition as its [commercial license](https://chevereto.com/license) restricts re-distribution rights.
 

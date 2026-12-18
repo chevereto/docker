@@ -21,7 +21,7 @@ services:
       timeout: 5s
       retries: 3
     command:
-      - --providers.http.endpoint=http://php:8080/_/api/4/config/traefik
+      - --providers.http.endpoint=http://php:8080/_/api/config/traefik
       - --providers.http.pollInterval=30s
       - --providers.http.headers.X-API-Key=${TENANTS_API_KEY}
       - --providers.file.filename=/traefik-tls.yml

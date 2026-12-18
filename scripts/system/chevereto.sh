@@ -2,11 +2,11 @@
 set -e
 DOWNLOAD_DIR=${PWD}"/.temp"
 WORKING_DIR=${PWD}"/chevereto"
-VERSION=${VERSION:-"4"}
+VERSION=${VERSION:-"5"}
 IMAGE_NAME=${IMAGE_NAME:-"chevereto"}
 PACKAGE=${VERSION}
 if [ -z ${CHEVERETO_LICENSE_KEY+x} ]; then
-    echo -n "Chevereto V4 License key (for paid edition): 🔑"
+    echo -n "Chevereto V5 License key (for paid edition): 🔑"
     read -s CHEVERETO_LICENSE_KEY
     echo ""
 fi
